@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <title>Forms</title>
+        <style>
+            button{
+                font-family: Arial;
+                font-size: 24px;
+
+                background-color: goldenrod;
+
+                width: 200px;
+                height: 200px;
+
+            }
+            button:hover{
+                background-color: burlywood;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <input type="text" name="nome_completo" placeholder="Nome Completo">
+            <input type="password" name="senha" placeholder="Senha">
+            <input type="submit">
+
+
+        <div>
+            Selecione seu tipo de moradia
+            <input name="moradia" type="radio" value="Casa">Casa
+            <input name="moradia" type="radio" value="Apartamento">Apartamento
+        </div>
+
+        <div>
+            <button>Click Here</button>
+        </div>
+
+        <div>
+            <input list="moradores" name="moradores" placeholder="quantidade moradores">
+                <datalist id="moradores">
+                    <option value="1"></option>
+                    <option value="2"></option>
+                    <option value="3"></option>
+                    <option value="4"></option>
+                </datalist>
+        </div>
+
+        </form>
+    </body>
+</html>
